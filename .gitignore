@@ -2,6 +2,9 @@
 __pycache__/
 *.py[codz]
 *$py.class
+# Python virtual environments
+.venv/
+venv/
 
 # C extensions
 *.so
